@@ -22,11 +22,11 @@ Caso queira utilizar a ferramenta, é recomendado montar (compilar) o executáve
 
 *Montador (Assembler)*
 ```
-nasm -f win32 wt.asm
+nasm -f win32 wtj.asm
 ```
 *Ligador (Linker)*
 ```
-golink /entry _main wt.obj Shell32.dll User32.dll Kernel32.dll /mix && rename wt.exe "WT Janitor.exe"
+golink /entry _main wtj.obj Shell32.dll User32.dll Kernel32.dll /mix && rename wtj.exe "WT Janitor.exe"
 ```
 *Execução*
 ```
