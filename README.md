@@ -24,13 +24,13 @@ If you want to use the tool, it is recommended to assemble the executable from t
 *Assembler*
 
 ```
-nasm -f win32 wt.asm
+nasm -f win32 wtj.asm
 ```
 
 *Linker*
 
 ```
-golink /entry _main wt.obj Shell32.dll User32.dll Kernel32.dll /mix && rename wt.exe "WT Janitor.exe"
+golink /entry _main wtj.obj Shell32.dll User32.dll Kernel32.dll /mix && rename wtj.exe "WT Janitor.exe"
 ```
 
 *Execution*
